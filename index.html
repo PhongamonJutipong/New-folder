@@ -1,0 +1,1992 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Gear Consultant | Find Your Perfect Setup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cyber: {
+                            black: '#09090b',
+                            dark: '#0f0f12',
+                            zinc: '#18181b',
+                            violet: '#8b5cf6',
+                            cyan: '#06b6d4',
+                            pink: '#ec4899',
+                            green: '#10b981',
+                            yellow: '#f59e0b'
+                        }
+                    },
+                    fontFamily: {
+                        orbitron: ['Orbitron', 'sans-serif'],
+                        rajdhani: ['Rajdhani', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif']
+                    },
+                    animation: {
+                        'pulse-glow': 'pulse-glow 2s ease-in-out infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'glitch': 'glitch 1s linear infinite',
+                        'typing': 'typing 3.5s steps(40, end)',
+                        'blink': 'blink .75s step-end infinite',
+                        'neon-pulse': 'neon-pulse 1.5s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        'pulse-glow': {
+                            '0%, 100%': { boxShadow: '0 0 20px rgba(139, 92, 246, 0.5)' },
+                            '50%': { boxShadow: '0 0 40px rgba(139, 92, 246, 0.8), 0 0 60px rgba(6, 182, 212, 0.4)' }
+                        },
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-20px)' }
+                        },
+                        'glitch': {
+                            '2%, 64%': { transform: 'translate(2px,0) skew(0deg)' },
+                            '4%, 60%': { transform: 'translate(-2px,0) skew(0deg)' },
+                            '62%': { transform: 'translate(0,0) skew(5deg)' }
+                        },
+                        'typing': {
+                            'from': { width: '0' },
+                            'to': { width: '100%' }
+                        },
+                        'blink': {
+                            'from, to': { borderColor: 'transparent' },
+                            '50%': { borderColor: 'cyan' }
+                        },
+                        'neon-pulse': {
+                            '0%, 100%': { opacity: '1' },
+                            '50%': { opacity: '0.5' }
+                        }
+                    },
+                    backgroundImage: {
+                        'cyber-grid': 'linear-gradient(rgba(139, 92, 246, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(139, 92, 246, 0.03) 1px, transparent 1px)',
+                        'gradient-radial': 'radial-gradient(ellipse at center, var(--tw-gradient-stops))'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #09090b;
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #18181b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #8b5cf6, #06b6d4);
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(180deg, #a78bfa, #22d3ee);
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(24, 24, 27, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-strong {
+            background: rgba(15, 15, 18, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+        }
+
+        /* Neon Glow Effects */
+        .neon-violet {
+            box-shadow: 0 0 10px rgba(139, 92, 246, 0.5), 0 0 20px rgba(139, 92, 246, 0.3), 0 0 30px rgba(139, 92, 246, 0.1);
+        }
+
+        .neon-cyan {
+            box-shadow: 0 0 10px rgba(6, 182, 212, 0.5), 0 0 20px rgba(6, 182, 212, 0.3), 0 0 30px rgba(6, 182, 212, 0.1);
+        }
+
+        .neon-pink {
+            box-shadow: 0 0 10px rgba(236, 72, 153, 0.5), 0 0 20px rgba(236, 72, 153, 0.3);
+        }
+
+        .text-glow-violet {
+            text-shadow: 0 0 10px rgba(139, 92, 246, 0.8), 0 0 20px rgba(139, 92, 246, 0.5), 0 0 40px rgba(139, 92, 246, 0.3);
+        }
+
+        .text-glow-cyan {
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.8), 0 0 20px rgba(6, 182, 212, 0.5), 0 0 40px rgba(6, 182, 212, 0.3);
+        }
+
+        /* Cyber Grid Background */
+        .cyber-grid-bg {
+            background-size: 50px 50px;
+            background-image:
+                linear-gradient(to right, rgba(139, 92, 246, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(139, 92, 246, 0.03) 1px, transparent 1px);
+        }
+
+        /* Gradient Border */
+        .gradient-border {
+            position: relative;
+            background: #18181b;
+            border-radius: 16px;
+        }
+
+        .gradient-border::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            padding: 2px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #8b5cf6, #06b6d4, #ec4899);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            pointer-events: none;
+        }
+
+        /* Animated Background */
+        .animated-bg {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .animated-bg::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+            top: -200px;
+            right: -200px;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .animated-bg::after {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(6, 182, 212, 0.1) 0%, transparent 70%);
+            bottom: -150px;
+            left: -150px;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+
+        /* Button Styles */
+        .btn-cyber {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 32px;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #f8fafc;
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .btn-cyber::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .btn-cyber:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.5), 0 10px 40px rgba(139, 92, 246, 0.3);
+        }
+
+        .btn-cyber:hover::before {
+            opacity: 1;
+        }
+
+        .btn-cyber span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn-cyber-secondary {
+            background: transparent;
+            border: 2px solid #8b5cf6;
+            color: #8b5cf6;
+        }
+
+        .btn-cyber-secondary:hover {
+            background: #8b5cf6;
+            color: #f8fafc;
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.4);
+        }
+
+        /* Selection Cards */
+        .selection-card {
+            position: relative;
+            padding: 32px;
+            background: rgba(24, 24, 27, 0.6);
+            border: 2px solid rgba(139, 92, 246, 0.2);
+            border-radius: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        .selection-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(6, 182, 212, 0.05));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .selection-card:hover {
+            border-color: rgba(139, 92, 246, 0.5);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 30px rgba(139, 92, 246, 0.2);
+        }
+
+        .selection-card:hover::before {
+            opacity: 1;
+        }
+
+        .selection-card.active {
+            border-color: #8b5cf6;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(6, 182, 212, 0.1));
+            box-shadow: 0 0 40px rgba(139, 92, 246, 0.3), inset 0 0 40px rgba(139, 92, 246, 0.1);
+        }
+
+        .selection-card.active::after {
+            content: '';
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 24px;
+            height: 24px;
+            background: #8b5cf6;
+            border-radius: 50%;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='white' viewBox='0 0 20 20'%3E%3Cpath fill-rule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clip-rule='evenodd'/%3E%3C/svg%3E");
+            background-size: 16px;
+            background-position: center;
+            background-repeat: no-repeat;
+            animation: scale-in 0.3s ease;
+        }
+
+        @keyframes scale-in {
+            from { transform: scale(0); }
+            to { transform: scale(1); }
+        }
+
+        /* Product Card */
+        .product-card {
+            position: relative;
+            background: linear-gradient(180deg, #18181b 0%, #0f0f12 100%);
+            border: 1px solid rgba(139, 92, 246, 0.2);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: rgba(139, 92, 246, 0.4);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4), 0 0 50px rgba(139, 92, 246, 0.2);
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #8b5cf6, #06b6d4, #ec4899);
+        }
+
+        /* Stat Bar */
+        .stat-bar {
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            overflow: hidden;
+        }
+
+        .stat-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+            border-radius: 3px;
+            transition: width 1s ease;
+        }
+
+        /* Chat Interface */
+        .chat-container {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            width: 380px;
+            max-width: calc(100vw - 60px);
+            height: 520px;
+            max-height: calc(100vh - 160px);
+            background: rgba(15, 15, 18, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 24px;
+            overflow: hidden;
+            z-index: 1000;
+            display: none;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5), 0 0 100px rgba(139, 92, 246, 0.15);
+        }
+
+        .chat-container.active {
+            display: flex;
+            flex-direction: column;
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        .chat-messages {
+            flex: 1;
+            overflow-y: auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .message {
+            max-width: 85%;
+            padding: 12px 16px;
+            border-radius: 16px;
+            font-size: 14px;
+            line-height: 1.5;
+            animation: messageIn 0.3s ease;
+        }
+
+        @keyframes messageIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .message-ai {
+            align-self: flex-start;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.15), rgba(6, 182, 212, 0.05));
+            border: 1px solid rgba(6, 182, 212, 0.2);
+            color: #e2e8f0;
+            border-bottom-left-radius: 4px;
+        }
+
+        .message-user {
+            align-self: flex-end;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.2), rgba(139, 92, 246, 0.1));
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            color: #f8fafc;
+            border-bottom-right-radius: 4px;
+        }
+
+        /* Chat FAB */
+        .chat-fab {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            box-shadow: 0 10px 30px rgba(139, 92, 246, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .chat-fab:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(139, 92, 246, 0.5);
+        }
+
+        .chat-fab::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+            z-index: -1;
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+
+        /* Loading Animation */
+        .loading-cyber {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .loading-cyber span {
+            width: 12px;
+            height: 12px;
+            background: #8b5cf6;
+            border-radius: 50%;
+            animation: bounce 1.4s infinite ease-in-out both;
+        }
+
+        .loading-cyber span:nth-child(1) { animation-delay: -0.32s; }
+        .loading-cyber span:nth-child(2) { animation-delay: -0.16s; background: #06b6d4; }
+
+        @keyframes bounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+
+        /* Progress Bar Animation */
+        .progress-container {
+            width: 100%;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #8b5cf6, #06b6d4, #ec4899);
+            border-radius: 2px;
+            animation: progress 2s ease-in-out infinite;
+        }
+
+        @keyframes progress {
+            0% { width: 0%; margin-left: 0; }
+            50% { width: 60%; margin-left: 20%; }
+            100% { width: 0%; margin-left: 100%; }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem !important;
+            }
+
+            .selection-card {
+                padding: 20px;
+            }
+
+            .chat-container {
+                bottom: 90px;
+                right: 15px;
+                left: 15px;
+                width: auto;
+            }
+
+            .chat-fab {
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+
+        /* Scanline Effect */
+        .scanlines {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            background: repeating-linear-gradient(
+                0deg,
+                transparent,
+                transparent 2px,
+                rgba(0, 0, 0, 0.03) 2px,
+                rgba(0, 0, 0, 0.03) 4px
+            );
+        }
+
+        /* Particle Background */
+        .particles {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(139, 92, 246, 0.5);
+            border-radius: 50%;
+            animation: particle-float 15s infinite;
+        }
+
+        @keyframes particle-float {
+            0%, 100% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="cyber-grid-bg min-h-screen">
+    <!-- Scanlines Overlay -->
+    <div class="scanlines"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-cyber-violet to-cyber-cyan flex items-center justify-center">
+                    <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                </div>
+                <span class="font-orbitron font-bold text-xl text-glow-violet">GEAR<span class="text-cyber-cyan">FORGE</span></span>
+            </div>
+            <button onclick="scrollToConsultant()" class="btn-cyber">
+                <span>Start Config</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <div class="animated-bg"></div>
+        <div class="particles" id="particles"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyber-violet/10 border border-cyber-violet/30 mb-8">
+                <span class="w-2 h-2 rounded-full bg-cyber-green animate-pulse"></span>
+                <span class="text-sm font-rajdhani text-cyber-cyan tracking-wider">SYSTEMS ONLINE</span>
+            </div>
+
+            <h1 class="hero-title font-orbitron font-black text-6xl md:text-7xl lg:text-8xl mb-6 leading-tight">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-cyber-violet to-cyber-cyan">FIND YOUR</span>
+                <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyber-violet via-cyber-pink to-cyber-cyan text-glow-violet">PERFECT GEAR</span>
+            </h1>
+
+            <p class="font-rajdhani text-xl md:text-2xl text-gray-400 mb-12 max-w-2xl mx-auto leading-relaxed">
+                AI-powered consultation engine for competitive gamers. Get personalized recommendations based on your playstyle, genre, and preferences.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button onclick="scrollToConsultant()" class="btn-cyber text-lg px-10 py-5 animate-pulse-glow">
+                    <span>Find Your Setup</span>
+                </button>
+                <button onclick="openChat()" class="btn-cyber btn-cyber-secondary text-lg px-10 py-5">
+                    <span>Ask AI Expert</span>
+                </button>
+            </div>
+
+            <!-- Stats -->
+            <div class="mt-16 grid grid-cols-3 gap-8 max-w-2xl mx-auto">
+                <div class="text-center">
+                    <div class="font-orbitron font-bold text-3xl text-cyber-violet">500+</div>
+                    <div class="font-rajdhani text-gray-500 text-sm mt-1">Products</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-orbitron font-bold text-3xl text-cyber-cyan">98%</div>
+                    <div class="font-rajdhani text-gray-500 text-sm mt-1">Accuracy</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-orbitron font-bold text-3xl text-cyber-pink">10K+</div>
+                    <div class="font-rajdhani text-gray-500 text-sm mt-1">Gamers</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-cyber-violet" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- The Consultant Section -->
+    <section id="consultant" class="relative py-24 px-6">
+        <div class="max-w-4xl mx-auto">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyber-cyan/10 border border-cyber-cyan/30 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-cyber-cyan animate-pulse"></span>
+                    <span class="text-sm font-rajdhani text-cyber-cyan tracking-wider uppercase">Smart Consultant</span>
+                </div>
+                <h2 class="font-orbitron font-bold text-4xl md:text-5xl mb-4">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyber-violet to-cyber-cyan">CONFIGURE</span> YOUR LOADOUT
+                </h2>
+                <p class="font-rajdhani text-gray-400 text-lg">Answer a few questions to get personalized gear recommendations</p>
+            </div>
+
+            <!-- Consultant Card -->
+            <div class="gradient-border p-1">
+                <div class="glass-strong rounded-2xl p-8 md:p-12">
+                    <!-- Progress Bar -->
+                    <div class="mb-8">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="font-rajdhani text-sm text-gray-400">Progress</span>
+                            <span class="font-orbitron text-sm text-cyber-violet" id="progress-text">Step 1 of 3</span>
+                        </div>
+                        <div class="progress-container">
+                            <div class="progress-bar" id="progress-bar" style="width: 33%"></div>
+                        </div>
+                    </div>
+
+                    <!-- Step 1: Genre Selection -->
+                    <div id="step-1" class="step-content">
+                        <h3 class="font-orbitron font-semibold text-2xl text-center mb-8">Select Your Game Genre</h3>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="selection-card group" data-value="fps" onclick="selectGenre('fps')">
+                                <div class="text-center relative z-10">
+                                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-red-500/20 to-orange-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                        <svg class="w-8 h-8 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="font-orbitron font-semibold text-lg mb-2">FPS</h4>
+                                    <p class="font-rajdhani text-gray-400 text-sm">First Person Shooter</p>
+                                    <p class="font-rajdhani text-cyber-violet text-xs mt-2">Valorant, CS2, Apex Legends</p>
+                                </div>
+                            </div>
+
+                            <div class="selection-card group" data-value="moba" onclick="selectGenre('moba')">
+                                <div class="text-center relative z-10">
+                                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-blue-500/20 to-cyan-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                        <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="font-orbitron font-semibold text-lg mb-2">MOBA</h4>
+                                    <p class="font-rajdhani text-gray-400 text-sm">Multiplayer Battle Arena</p>
+                                    <p class="font-rajdhani text-cyber-cyan text-xs mt-2">League, Dota 2, SMITE</p>
+                                </div>
+                            </div>
+
+                            <div class="selection-card group" data-value="rpg" onclick="selectGenre('rpg')">
+                                <div class="text-center relative z-10">
+                                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-purple-500/20 to-pink-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                        <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="font-orbitron font-semibold text-lg mb-2">RPG</h4>
+                                    <p class="font-rajdhani text-gray-400 text-sm">Role Playing Game</p>
+                                    <p class="font-rajdhani text-cyber-pink text-xs mt-2">WoW, FF14, ESO</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Experience Level -->
+                    <div id="step-2" class="step-content hidden">
+                        <h3 class="font-orbitron font-semibold text-2xl text-center mb-8">What's Your Experience Level?</h3>
+                        <div class="grid md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+                            <div class="selection-card group" data-value="casual" onclick="selectExperience('casual')">
+                                <div class="text-center relative z-10 py-4">
+                                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-green-500/20 to-emerald-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                        <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="font-orbitron font-semibold text-lg mb-2">Casual</h4>
+                                    <p class="font-rajdhani text-gray-400 text-sm">Play for fun, not ranked</p>
+                                    <p class="font-rajdhani text-cyber-green text-xs mt-2">Budget-friendly options</p>
+                                </div>
+                            </div>
+
+                            <div class="selection-card group" data-value="competitive" onclick="selectExperience('competitive')">
+                                <div class="text-center relative z-10 py-4">
+                                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-yellow-500/20 to-orange-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                        <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="font-orbitron font-semibold text-lg mb-2">Competitive</h4>
+                                    <p class="font-rajdhani text-gray-400 text-sm">追求排名和性能</p>
+                                    <p class="font-rajdhani text-cyber-yellow text-xs mt-2">Maximum performance</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center mt-8">
+                            <button onclick="goBack(1)" class="text-cyber-cyan hover:text-white font-rajdhani transition-colors">
+                                ← Back to Genre
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Hand Size -->
+                    <div id="step-3" class="step-content hidden">
+                        <h3 class="font-orbitron font-semibold text-2xl text-center mb-8">What's Your Grip Style?</h3>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="selection-card group" data-value="palm" onclick="selectGrip('palm')">
+                                <div class="text-center relative z-10">
+                                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-indigo-500/20 to-violet-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                        <svg class="w-8 h-8 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 11.5V14m0-2.5v-6a1.5 1.5 0 113 0m-3 6a1.5 1.5 0 00-3 0v2a7.5 7.5 0 0015 0v-5a1.5 1.5 0 00-3 0m-6-3V11m0-5.5v-1a1.5 1.5 0 013 0v1m0 0V11m0-5.5a1.5 1.5 0 013 0v3m0 0V11"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="font-orbitron font-semibold text-lg mb-2">Palm Grip</h4>
+                                    <p class="font-rajdhani text-gray-400 text-sm">Full hand contact</p>
+                                    <p class="font-rajdhani text-cyber-violet text-xs mt-2">Comfort focused</p>
+                                </div>
+                            </div>
+
+                            <div class="selection-card group" data-value="claw" onclick="selectGrip('claw')">
+                                <div class="text-center relative z-10">
+                                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-cyan-500/20 to-blue-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                        <svg class="w-8 h-8 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="font-orbitron font-semibold text-lg mb-2">Claw Grip</h4>
+                                    <p class="font-rajdhani text-gray-400 text-sm">Arched fingers</p>
+                                    <p class="font-rajdhani text-cyber-cyan text-xs mt-2">Balanced control</p>
+                                </div>
+                            </div>
+
+                            <div class="selection-card group" data-value="fingertip" onclick="selectGrip('fingertip')">
+                                <div class="text-center relative z-10">
+                                    <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-pink-500/20 to-rose-500/20 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                        <svg class="w-8 h-8 text-pink-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/>
+                                        </svg>
+                                    </div>
+                                    <h4 class="font-orbitron font-semibold text-lg mb-2">Fingertip</h4>
+                                    <p class="font-rajdhani text-gray-400 text-sm">Tips only</p>
+                                    <p class="font-rajdhani text-cyber-pink text-xs mt-2">Maximum speed</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="text-center mt-8">
+                            <button onclick="goBack(2)" class="text-cyber-cyan hover:text-white font-rajdhani transition-colors">
+                                ← Back to Experience
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Loading State -->
+                    <div id="loading-state" class="hidden text-center py-12">
+                        <div class="loading-cyber mb-6">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <h3 class="font-orbitron font-semibold text-xl text-cyber-violet mb-2">ANALYZING YOUR PROFILE</h3>
+                        <p class="font-rajdhani text-gray-400">Matching your preferences with our database...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="relative py-24 px-6 hidden">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-cyber-green/10 border border-cyber-green/30 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-cyber-green animate-pulse"></span>
+                    <span class="text-sm font-rajdhani text-cyber-green tracking-wider uppercase">Recommendations Ready</span>
+                </div>
+                <h2 class="font-orbitron font-bold text-4xl md:text-5xl mb-4">
+                    YOUR <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyber-violet to-cyber-cyan">OPTIMAL</span> LOADOUT
+                </h2>
+                <p class="font-rajdhani text-gray-400 text-lg">Based on your <span id="result-genre" class="text-cyber-violet">FPS</span> gameplay with <span id="result-grip" class="text-cyber-cyan">Palm</span> grip style</p>
+            </div>
+
+            <!-- Recommended Products Grid -->
+            <div id="products-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Products will be injected here -->
+            </div>
+
+            <!-- Why Section -->
+            <div class="mt-12 gradient-border p-1">
+                <div class="glass rounded-2xl p-8">
+                    <h3 class="font-orbitron font-semibold text-xl text-cyber-cyan mb-6 flex items-center gap-3">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                        </svg>
+                        THE WHY - Technical Justification
+                    </h3>
+                    <div id="why-section" class="space-y-4">
+                        <!-- Dynamic content will be injected here -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button onclick="resetConsultant()" class="btn-cyber btn-cyber-secondary">
+                    <span>Start Over</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative py-12 px-6 border-t border-white/5">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-cyber-violet to-cyber-cyan flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <span class="font-orbitron font-bold text-lg">GEAR<span class="text-cyber-cyan">FORGE</span></span>
+                </div>
+
+                <div class="flex items-center gap-6">
+                    <a href="#" class="text-gray-400 hover:text-cyber-violet transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-cyber-violet transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-cyber-violet transition-colors">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                </div>
+
+                <p class="font-rajdhani text-gray-500 text-sm">© 2024 GearForge. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat FAB -->
+    <button onclick="toggleChat()" class="chat-fab" id="chat-fab">
+        <svg class="w-7 h-7 text-white" id="chat-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+        </svg>
+        <svg class="w-7 h-7 text-white hidden" id="close-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+    </button>
+
+    <!-- Chat Container -->
+    <div class="chat-container" id="chat-container">
+        <!-- Chat Header -->
+        <div class="glass border-b border-white/10 p-4 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-cyber-violet to-cyber-cyan flex items-center justify-center">
+                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+                </svg>
+            </div>
+            <div>
+                <h4 class="font-orbitron font-semibold text-sm">AI Gear Expert</h4>
+                <div class="flex items-center gap-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyber-green"></span>
+                    <span class="text-xs text-gray-400">Online</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Messages -->
+        <div class="chat-messages" id="chat-messages">
+            <div class="message message-ai">
+                <strong class="text-cyber-cyan block mb-1">AI Gear Expert</strong>
+                Systems Online. I'm your gaming gear consultant. Ask me about sensors, polling rates, or get recommendations!
+            </div>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="p-4 border-t border-white/10">
+            <div class="flex gap-2">
+                <input type="text" id="chat-input" placeholder="Ask about gaming gear..."
+                    class="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-cyber-violet transition-colors">
+                <button onclick="sendMessage()" class="w-12 h-12 rounded-xl bg-gradient-to-br from-cyber-violet to-cyber-purple flex items-center justify-center hover:scale-105 transition-transform">
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ========================================
+        // STATE MANAGEMENT
+        // ========================================
+        let userPreferences = {
+            genre: null,
+            experience: null,
+            grip: null
+        };
+
+        let currentStep = 1;
+
+        // ========================================
+        // PRODUCT DATABASE
+        // ========================================
+        const products = [
+            // FPS Mice
+            {
+                id: 1,
+                name: "Viper Ultralight Pro",
+                category: "Mouse",
+                image: "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400&h=400&fit=crop",
+                price: "$129.99",
+                tags: ["fps", "competitive", "fingertip", "claw"],
+                specs: { dpi: "20000", weight: "58g", polling: "8000Hz" },
+                stats: { speed: 95, control: 75, comfort: 70 },
+                description: "Ultra-lightweight champion with 58g weight and 8000Hz polling rate for competitive FPS gaming."
+            },
+            {
+                id: 2,
+                name: "DeathAdder V3",
+                category: "Mouse",
+                image: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop",
+                price: "$89.99",
+                tags: ["fps", "moba", "competitive", "palm", "claw"],
+                specs: { dpi: "20000", weight: "63g", polling: "4000Hz" },
+                stats: { speed: 85, control: 90, comfort: 95 },
+                description: "The legendary shape refined. Perfect palm grip comfort with optical switches."
+            },
+            {
+                id: 3,
+                name: "G Pro X Superlight",
+                category: "Mouse",
+                image: "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400&h=400&fit=crop",
+                price: "$159.99",
+                tags: ["fps", "moba", "competitive", "palm", "fingertip"],
+                specs: { dpi: "25600", weight: "60g", polling: "2000Hz" },
+                stats: { speed: 90, control: 80, comfort: 85 },
+                description: "Wireless perfection. 60g lightweight design with HERO 25K sensor."
+            },
+            // MOBA Mice
+            {
+                id: 4,
+                name: "Basilisk V3 Pro",
+                category: "Mouse",
+                image: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop",
+                price: "$99.99",
+                tags: ["moba", "rpg", "competitive", "palm", "claw"],
+                specs: { dpi: "26000", weight: "101g", polling: "1000Hz" },
+                stats: { speed: 75, control: 95, comfort: 90 },
+                description: "11 programmable buttons perfect for MOBA ability spam and macros."
+            },
+            {
+                id: 5,
+                name: "Naga Trinity",
+                category: "Mouse",
+                image: "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400&h=400&fit=crop",
+                price: "$79.99",
+                tags: ["moba", "casual", "palm"],
+                specs: { dpi: "20000", weight: "120g", polling: "1000Hz" },
+                stats: { speed: 65, control: 90, comfort: 85 },
+                description: "Modular side panels for different grip styles. Perfect for MOBA gamers."
+            },
+            // RPG Mice
+            {
+                id: 6,
+                name: "Lancehead Wireless",
+                category: "Mouse",
+                image: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop",
+                price: "$119.99",
+                tags: ["rpg", "moba", "casual", "palm"],
+                specs: { dpi: "16000", weight: "110g", polling: "1000Hz" },
+                stats: { speed: 70, control: 85, comfort: 95 },
+                description: "Comfort-focused design for long gaming sessions. Perfect for immersive RPGs."
+            },
+            // Keyboards
+            {
+                id: 7,
+                name: "Huntsman Tournament",
+                category: "Keyboard",
+                image: "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&h=400&fit=crop",
+                price: "$119.99",
+                tags: ["fps", "competitive"],
+                specs: { switches: "Optical Linear", actuation: "1.2mm", rgb: "Chroma" },
+                stats: { speed: 95, control: 80, comfort: 75 },
+                description: "Fast optical switches with 0.2ms response time. Every millisecond counts."
+            },
+            {
+                id: 8,
+                name: "BlackWidow V4 Pro",
+                category: "Keyboard",
+                image: "https://images.unsplash.com/photo-1595225476474-87563907a212?w=400&h=400&fit=crop",
+                price: "$229.99",
+                tags: ["moba", "rpg", "competitive"],
+                specs: { switches: "Green Tactile", actuation: "1.9mm", rgb: "Chroma" },
+                stats: { speed: 75, control: 95, comfort: 85 },
+                description: "Satisfying tactile feedback for ability spamming. Dedicated media keys."
+            },
+            // Headsets
+            {
+                id: 9,
+                name: "BlackShark V2",
+                category: "Headset",
+                image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+                price: "$99.99",
+                tags: ["fps", "competitive"],
+                specs: { driver: "50mm Titanium", surround: "THX Spatial", mic: "HyperClear" },
+                stats: { speed: 90, control: 85, comfort: 80 },
+                description: "THX Spatial Audio for positional precision. Hear footsteps before you see them."
+            },
+            {
+                id: 10,
+                name: "Cloud Alpha Wireless",
+                category: "Headset",
+                image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+                price: "$159.99",
+                tags: ["moba", "rpg", "casual"],
+                specs: { driver: "50mm Custom", battery: "300hrs", mic: "Discord" },
+                stats: { speed: 75, control: 80, comfort: 95 },
+                description: "Insane 300-hour battery life. Perfect for marathon gaming sessions."
+            }
+        ];
+
+        // ========================================
+        // AI RESPONSES DATABASE
+        // ========================================
+        const aiResponses = {
+            wireless: "Wireless technology has come a long way! Modern 2.4GHz wireless adapters match or even beat wired latency (0.5ms). For competitive gaming, I'd recommend wireless mice with 2.4GHz adapters over Bluetooth, which has higher latency.",
+            latency: "Lower latency = better response time. Look for:\n\n• <strong>Polling Rate:</strong> 8000Hz is the current gold standard (0.125ms)\n• <strong>Connection:</strong> 2.4GHz < Bluetooth\n• <strong>Sensor:</strong> Focus on sensor quality (PixArt PAW3395, HERO 25K)\n\nFor competitive FPS, every millisecond matters!",
+            dpi: "DPI (Dots Per Inch) is more nuanced than most think:\n\n• <strong>Low DPI (400-800):</strong> Better for precision FPS\n• <strong>High DPI (1600-32000):</strong> Good for MOBA/RPG with large monitors\n• <strong>What's most important:</strong> Find YOUR sensitivity and stick with it!",
+            weight: "Mouse weight significantly affects performance:\n\n• <strong><60g:</strong> Ultralight - reduces fatigue, faster flicks\n• <strong>60-70g:</strong> Competitive sweet spot\n• <strong>70-100g:</strong> Balanced, good control\n• <strong>100g+:</strong> Premium features, comfortable for long sessions",
+            budget: "For budget-conscious gamers, I recommend:\n\n• <strong>Mouse:</strong> Look for PixArt 3335 sensor - excellent value\n• <strong>Keyboard:</strong> Budget mechanical boards have come far - get Gateron Milky Yellow switches\n• <strong>Headset:</strong> Focus on comfort and microphone quality for team chat",
+            switches: "Keyboard switch types:\n\n• <strong>Linear (Red):</strong> Smooth, fast - great for FPS\n• <strong>Tactile (Brown):</strong> Bump feedback - good for typing+gaming\n• <strong>Clicky (Blue):</strong> Loud feedback - satisfying but can annoy teammates!",
+            microphone: "For team communication:\n\n• <strong>Cardioid mic pattern</strong> rejects background noise\n• <strong>Noise gate</strong> cuts background when you're quiet\n• <strong>USB vs 3.5mm:</strong> USB gives you a built-in audio card",
+            default: "That's a great question! I'm specialized in gaming peripherals. Try asking about:\n\n• Wireless vs wired latency\n• Optimal DPI settings\n• Mouse weight recommendations\n• Budget gear suggestions\n• Switch types for different genres"
+        };
+
+        // ========================================
+        // NAVIGATION FUNCTIONS
+        // ========================================
+        function scrollToConsultant() {
+            document.getElementById('consultant').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ========================================
+        // CONSULTANT LOGIC
+        // ========================================
+        function selectGenre(genre) {
+            // Update UI
+            document.querySelectorAll('#step-1 .selection-card').forEach(card => {
+                card.classList.remove('active');
+            });
+            document.querySelector(`#step-1 .selection-card[data-value="${genre}"]`).classList.add('active');
+
+            userPreferences.genre = genre;
+
+            // Move to next step
+            setTimeout(() => {
+                goToStep(2);
+            }, 300);
+        }
+
+        function selectExperience(experience) {
+            // Update UI
+            document.querySelectorAll('#step-2 .selection-card').forEach(card => {
+                card.classList.remove('active');
+            });
+            document.querySelector(`#step-2 .selection-card[data-value="${experience}"]`).classList.add('active');
+
+            userPreferences.experience = experience;
+
+            // Move to next step
+            setTimeout(() => {
+                goToStep(3);
+            }, 300);
+        }
+
+        function selectGrip(grip) {
+            // Update UI
+            document.querySelectorAll('#step-3 .selection-card').forEach(card => {
+                card.classList.remove('active');
+            });
+            document.querySelector(`#step-3 .selection-card[data-value="${grip}"]`).classList.add('active');
+
+            userPreferences.grip = grip;
+
+            // Start loading and show results
+            setTimeout(() => {
+                showResults();
+            }, 500);
+        }
+
+        function goToStep(step) {
+            // Hide all steps
+            document.querySelectorAll('.step-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById('loading-state').classList.add('hidden');
+
+            // Show current step
+            document.getElementById(`step-${step}`).classList.remove('hidden');
+
+            currentStep = step;
+
+            // Update progress
+            const progress = Math.min((step / 3) * 100, 100);
+            document.getElementById('progress-bar').style.width = `${progress}%`;
+            document.getElementById('progress-text').textContent = `Step ${step} of 3`;
+        }
+
+        function goBack(fromStep) {
+            if (fromStep === 1) {
+                goToStep(1);
+            } else if (fromStep === 2) {
+                goToStep(2);
+            }
+        }
+
+        // ========================================
+        // RECOMMENDATION ENGINE
+        // ========================================
+        function showResults() {
+            // Hide questionnaire
+            document.querySelectorAll('.step-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById('loading-state').classList.remove('hidden');
+
+            // Update progress
+            document.getElementById('progress-bar').style.width = '100%';
+            document.getElementById('progress-text').textContent = 'ANALYZING...';
+
+            // Simulate processing
+            setTimeout(() => {
+                generateRecommendations();
+
+                // Show results section
+                document.getElementById('consultant').classList.add('hidden');
+                document.getElementById('results').classList.remove('hidden');
+
+                // Update result info
+                const genreNames = { fps: 'FPS', moba: 'MOBA', rpg: 'RPG' };
+                const gripNames = { palm: 'Palm Grip', claw: 'Claw Grip', fingertip: 'Fingertip' };
+                document.getElementById('result-genre').textContent = genreNames[userPreferences.genre];
+                document.getElementById('result-grip').textContent = gripNames[userPreferences.grip];
+
+                // Scroll to results
+                document.getElementById('results').scrollIntoView({ behavior: 'smooth' });
+            }, 2000);
+        }
+
+        function generateRecommendations() {
+            // Filter products based on user preferences
+            const recommended = products.filter(product => {
+                const matches = product.tags.some(tag => {
+                    return tag === userPreferences.genre ||
+                           tag === userPreferences.experience ||
+                           tag === userPreferences.grip;
+                });
+                return matches;
+            });
+
+            // Sort by relevance (more matches = higher)
+            recommended.sort((a, b) => {
+                const aMatches = a.tags.filter(t =>
+                    t === userPreferences.genre ||
+                    t === userPreferences.experience ||
+                    t === userPreferences.grip
+                ).length;
+                const bMatches = b.tags.filter(t =>
+                    t === userPreferences.genre ||
+                    t === userPreferences.experience ||
+                    t === userPreferences.grip
+                ).length;
+                return bMatches - aMatches;
+            });
+
+            // Take top 3
+            const top3 = recommended.slice(0, 3);
+
+            // If not enough matches, add some general recommendations
+            if (top3.length < 3) {
+                const others = products.filter(p => !top3.includes(p)).slice(0, 3 - top3.length);
+                top3.push(...others);
+            }
+
+            renderProducts(top3);
+            generateWhySection(top3);
+        }
+
+        function renderProducts(products) {
+            const grid = document.getElementById('products-grid');
+            grid.innerHTML = products.map(product => `
+                <div class="product-card">
+                    <div class="relative h-48 bg-gradient-to-br from-cyber-dark to-cyber-zinc overflow-hidden">
+                        <img src="${product.image}" alt="${product.name}" class="w-full h-full object-cover opacity-80 hover:opacity-100 transition-opacity">
+                        <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-cyber-violet/20 border border-cyber-violet/50 text-xs font-rajdhani text-cyber-violet">
+                            ${product.category}
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-orbitron font-semibold text-lg mb-2">${product.name}</h3>
+                        <p class="font-rajdhani text-gray-400 text-sm mb-4">${product.description}</p>
+
+                        <!-- Specs -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            ${Object.entries(product.specs).map(([key, value]) => `
+                                <span class="px-2 py-1 rounded bg-white/5 text-xs text-gray-300 font-rajdhani">
+                                    ${key}: ${value}
+                                </span>
+                            `).join('')}
+                        </div>
+
+                        <!-- Stats -->
+                        <div class="space-y-3 mb-4">
+                            ${Object.entries(product.stats).map(([key, value]) => `
+                                <div>
+                                    <div class="flex justify-between text-xs mb-1">
+                                        <span class="text-gray-400 capitalize font-rajdhani">${key}</span>
+                                        <span class="text-cyber-cyan font-orbitron">${value}%</span>
+                                    </div>
+                                    <div class="stat-bar">
+                                        <div class="stat-bar-fill" style="width: ${value}%"></div>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+
+                        <div class="flex items-center justify-between">
+                            <span class="font-orbitron font-bold text-2xl text-cyber-violet">${product.price}</span>
+                            <button class="btn-cyber text-sm px-4 py-2">
+                                <span>View Details</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function generateWhySection(products) {
+            const whySection = document.getElementById('why-section');
+
+            const genreReasons = {
+                fps: "Your FPS focus requires low-latency peripherals with high polling rates for pixel-perfect accuracy.",
+                moba: "MOBA gaming demands many programmable buttons and reliable switches for rapid ability activation.",
+                rpg: "RPG sessions need comfortable, durable gear for extended play sessions."
+            };
+
+            const gripReasons = {
+                palm: "Palm grip users need ergonomic designs with full hand contact for comfort.",
+                claw: "Claw grip requires balanced mice with good rear support and quick movements.",
+                fingertip: "Fingertip grip needs lightweight mice with excellent glide for rapid adjustments."
+            };
+
+            const experienceMods = {
+                competitive: "Competitive play demands the best specs - we're prioritizing performance over price.",
+                casual: "Casual gaming allows us to balance value with quality for the best experience."
+            };
+
+            const reasons = [
+                {
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>`,
+                    title: "Genre Optimization",
+                    text: genreReasons[userPreferences.genre]
+                },
+                {
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>`,
+                    title: "Grip Style Match",
+                    text: gripReasons[userPreferences.grip]
+                },
+                {
+                    icon: `<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>`,
+                    title: "Experience Level",
+                    text: experienceMods[userPreferences.experience]
+                }
+            ];
+
+            whySection.innerHTML = reasons.map(reason => `
+                <div class="flex gap-4 p-4 rounded-xl bg-white/5 border border-white/5 hover:border-cyber-violet/30 transition-colors">
+                    <div class="w-10 h-10 rounded-lg bg-cyber-violet/20 flex items-center justify-center flex-shrink-0 text-cyber-violet">
+                        ${reason.icon}
+                    </div>
+                    <div>
+                        <h4 class="font-orbitron font-semibold text-sm mb-1">${reason.title}</h4>
+                        <p class="font-rajdhani text-gray-400 text-sm">${reason.text}</p>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function resetConsultant() {
+            // Reset state
+            userPreferences = { genre: null, experience: null, grip: null };
+            currentStep = 1;
+
+            // Clear selections
+            document.querySelectorAll('.selection-card').forEach(card => card.classList.remove('active'));
+
+            // Show consultant, hide results
+            document.getElementById('results').classList.add('hidden');
+            document.getElementById('consultant').classList.remove('hidden');
+
+            // Reset progress
+            document.getElementById('progress-bar').style.width = '33%';
+            document.getElementById('progress-text').textContent = 'Step 1 of 3';
+
+            // Show step 1
+            goToStep(1);
+
+            // Scroll to consultant
+            document.getElementById('consultant').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ========================================
+        // CHAT FUNCTIONS
+        // ========================================
+        function toggleChat() {
+            const container = document.getElementById('chat-container');
+            const fab = document.getElementById('chat-fab');
+            const chatIcon = document.getElementById('chat-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            if (container.classList.contains('active')) {
+                container.classList.remove('active');
+                fab.classList.remove('hidden');
+                chatIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            } else {
+                container.classList.add('active');
+                fab.classList.add('hidden');
+            }
+        }
+
+        function openChat() {
+            const container = document.getElementById('chat-container');
+            const fab = document.getElementById('chat-fab');
+            const chatIcon = document.getElementById('chat-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            container.classList.add('active');
+            fab.classList.add('hidden');
+            chatIcon.classList.add('hidden');
+            closeIcon.classList.remove('hidden');
+        }
+
+        function closeChat() {
+            const container = document.getElementById('chat-container');
+            const fab = document.getElementById('chat-fab');
+            const chatIcon = document.getElementById('chat-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            container.classList.remove('active');
+            fab.classList.remove('hidden');
+            chatIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chat-input');
+            const message = input.value.trim();
+
+            if (!message) return;
+
+            // Add user message
+            addMessage(message, 'user');
+            input.value = '';
+
+            // Simulate AI thinking
+            setTimeout(() => {
+                const response = getAIResponse(message);
+                addMessage(response, 'ai');
+            }, 500);
+        }
+
+        function addMessage(text, type) {
+            const messages = document.getElementById('chat-messages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${type === 'user' ? 'message-user' : 'message-ai'}`;
+
+            if (type === 'ai') {
+                messageDiv.innerHTML = `<strong class="text-cyber-cyan block mb-1">AI Gear Expert</strong>${text}`;
+            } else {
+                messageDiv.textContent = text;
+            }
+
+            messages.appendChild(messageDiv);
+            messages.scrollTop = messages.scrollHeight;
+        }
+
+        function getAIResponse(message) {
+            const lowerMessage = message.toLowerCase();
+
+            // Check for keywords
+            if (lowerMessage.includes('wireless') || lowerMessage.includes('wireless') || lowerMessage.includes('wifi')) {
+                return aiResponses.wireless;
+            }
+            if (lowerMessage.includes('latency') || lowerMessage.includes('delay') || lowerMessage.includes('response')) {
+                return aiResponses.latency;
+            }
+            if (lowerMessage.includes('dpi') || lowerMessage.includes('sensitivity')) {
+                return aiResponses.dpi;
+            }
+            if (lowerMessage.includes('weight') || lowerMessage.includes('lightweight') || lowerMessage.includes('light')) {
+                return aiResponses.weight;
+            }
+            if (lowerMessage.includes('budget') || lowerMessage.includes('cheap') || lowerMessage.includes('affordable')) {
+                return aiResponses.budget;
+            }
+            if (lowerMessage.includes('switch') || lowerMessage.includes('mechanical')) {
+                return aiResponses.switches;
+            }
+            if (lowerMessage.includes('mic') || lowerMessage.includes('microphone') || lowerMessage.includes('chat')) {
+                return aiResponses.microphone;
+            }
+
+            return aiResponses.default;
+        }
+
+        // Handle Enter key in chat
+        document.getElementById('chat-input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+
+        // ========================================
+        // PARTICLES
+        // ========================================
+        function createParticles() {
+            const container = document.getElementById('particles');
+            const particleCount = 20;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.animationDelay = `${Math.random() * 15}s`;
+                particle.style.animationDuration = `${15 + Math.random() * 10}s`;
+                container.appendChild(particle);
+            }
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            createParticles();
+        });
+    </script>
+
+<script>
+/**
+ * Iframe 元素高亮注入脚本
+ * 需要在目标网站中引入此脚本来支持跨域 iframe 高亮功能
+ *
+ * 使用方法：
+ * 1. 将此脚本添加到目标网站的 HTML 中
+ * 2. 或通过浏览器扩展、用户脚本等方式注入
+ */
+
+(function () {
+  "use strict";
+
+  // 检查是否在 iframe 中
+  if (window.self === window.top) {
+    return; // 不在 iframe 中，不执行
+  }
+
+  // 检查是否已经初始化过
+  if (window.__iframeHighlightInitialized) {
+    return;
+  }
+  window.__iframeHighlightInitialized = true;
+  console.log("Iframe 高亮脚本已加载");
+
+  // 创建高亮覆盖层
+  var overlay = document.createElement("div");
+  overlay.id = "iframe-highlight-overlay";
+  overlay.style.cssText = "\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100vw;\n    height: 100vh;\n    pointer-events: none;\n    z-index: 999999;\n    overflow: hidden;\n  ";
+
+  // 创建悬停高亮框（虚线边框）
+  var highlightBox = document.createElement("div");
+  highlightBox.id = "iframe-highlight-box";
+  highlightBox.style.cssText = "\n    position: absolute;\n    border: 2px dashed #007AFF;\n    background: rgba(0, 122, 255, 0.08);\n    pointer-events: none;\n    display: none;\n    transition: all 0.1s ease;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8);\n    border-radius: 2px;\n  ";
+
+  // 创建选中节点的常驻高亮框（实线边框）
+  var selectedBox = document.createElement("div");
+  selectedBox.id = "iframe-selected-box";
+  selectedBox.style.cssText = "\n    position: absolute;\n    border: 2px solid #007AFF;\n    pointer-events: none;\n    display: none;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 8px rgba(255, 107, 53, 0.4);\n    border-radius: 2px;\n    z-index: 1000000;\n  ";
+
+  // 创建悬停标签显示
+  var tagLabel = document.createElement("div");
+  tagLabel.id = "iframe-tag-label";
+  tagLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 2px 6px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 2px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000001;\n    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);\n    font-weight: 500;\n  ";
+
+  // 创建选中节点标签
+  var selectedLabel = document.createElement("div");
+  selectedLabel.id = "iframe-selected-label";
+  selectedLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 3px 8px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 3px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000002;\n    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);\n    font-weight: 600;\n  ";
+  overlay.appendChild(highlightBox);
+  overlay.appendChild(selectedBox);
+  overlay.appendChild(tagLabel);
+  overlay.appendChild(selectedLabel);
+  document.body.appendChild(overlay);
+
+  // 存储当前选中的元素
+  var selectedElement = null;
+  var highlightEnabled = false;
+
+  // 更新选中元素的高亮显示
+  function updateSelectedHighlight(element) {
+    console.log("updateSelectedHighlight called with:", element);
+    if (!element) {
+      selectedBox.style.display = "none";
+      selectedLabel.style.display = "none";
+      selectedElement = null;
+      console.log("Cleared selected highlight");
+      return;
+    }
+    selectedElement = element;
+    var rect = element.getBoundingClientRect();
+    console.log("Selected element rect:", rect);
+
+    // 更新选中高亮框位置
+    selectedBox.style.display = "block";
+    selectedBox.style.left = "".concat(rect.left - 2, "px");
+    selectedBox.style.top = "".concat(rect.top - 2, "px");
+    selectedBox.style.width = "".concat(rect.width + 4, "px");
+    selectedBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新选中标签位置和内容
+    selectedLabel.style.display = "block";
+    selectedLabel.textContent = "\u2713 <".concat(element.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 28;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 5) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    var labelWidth = selectedLabel.offsetWidth || 100; // 预估宽度
+    if (labelLeft + labelWidth > window.innerWidth - 10) {
+      labelLeft = window.innerWidth - labelWidth - 10;
+    }
+    selectedLabel.style.left = "".concat(Math.max(5, labelLeft), "px");
+    selectedLabel.style.top = "".concat(labelTop, "px");
+    console.log("Selected highlight positioned at:", {
+      left: selectedBox.style.left,
+      top: selectedBox.style.top,
+      width: selectedBox.style.width,
+      height: selectedBox.style.height
+    });
+  }
+  function getElementSelector(element) {
+    if (!(element instanceof Element)) throw new Error('Argument must be a DOM element');
+    var segments = [];
+    var current = element;
+    while (current !== document.documentElement) {
+      var selector = '';
+      // 优先检查唯一ID
+      if (current.id && document.querySelectorAll("#".concat(current.id)).length === 1) {
+        segments.unshift("#".concat(current.id));
+        break; // ID唯一，无需继续向上
+      }
+
+      // 生成类名选择器（取第一个有效类名）
+      var classes = Array.from(current.classList).filter(function (c) {
+        return !c.startsWith('js-');
+      });
+      var className = classes.length > 0 ? ".".concat(classes[0]) : '';
+
+      // 生成位置索引（nth-child）
+      var tag = current.tagName.toLowerCase();
+      if (!className) {
+        var siblings = Array.from(current.parentNode.children);
+        var index = siblings.findIndex(function (el) {
+          return el === current;
+        }) + 1;
+        selector = "".concat(tag, ":nth-child(").concat(index, ")");
+      } else {
+        selector = className;
+      }
+      segments.unshift(selector);
+      current = current.parentElement;
+    }
+
+    // 处理根元素
+    if (current === document.documentElement) {
+      segments.unshift('html');
+    }
+    return segments.join(' > ');
+  }
+
+  // 获取元素文本内容
+  function getElementText(element) {
+    var _element$textContent;
+    if (element.tagName === "INPUT") {
+      return element.value || element.placeholder || "";
+    }
+    if (element.tagName === "TEXTAREA") {
+      return element.value || element.placeholder || "";
+    }
+    var text = ((_element$textContent = element.textContent) === null || _element$textContent === void 0 ? void 0 : _element$textContent.trim()) || "";
+    return text.length > 50 ? text.substring(0, 50) + "..." : text;
+  }
+
+  // 获取元素属性信息
+  function getElementAttributes(element) {
+    var attrs = {};
+    for (var i = 0; i < element.attributes.length; i++) {
+      var attr = element.attributes[i];
+      attrs[attr.name] = attr.value;
+    }
+    return attrs;
+  }
+
+  // 鼠标悬停事件处理
+  function handleMouseOver(e) {
+    if (!highlightEnabled) return;
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免高亮 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 如果是已选中的元素，不显示悬停高亮
+    if (target === selectedElement) {
+      highlightBox.style.display = "none";
+      tagLabel.style.display = "none";
+      return;
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+
+    // 更新悬停高亮框位置
+    highlightBox.style.display = "block";
+    highlightBox.style.left = "".concat(rect.left - 2, "px");
+    highlightBox.style.top = "".concat(rect.top - 2, "px");
+    highlightBox.style.width = "".concat(rect.width + 4, "px");
+    highlightBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新标签位置和内容
+    tagLabel.style.display = "block";
+    tagLabel.textContent = "<".concat(target.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 22;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 0) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    if (labelLeft + tagLabel.offsetWidth > window.innerWidth) {
+      labelLeft = window.innerWidth - tagLabel.offsetWidth - 5;
+    }
+    tagLabel.style.left = "".concat(Math.max(0, labelLeft), "px");
+    tagLabel.style.top = "".concat(labelTop, "px");
+
+    // 发送消息到父窗口
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 鼠标离开事件处理
+  function handleMouseOut(e) {
+    if (!highlightEnabled) return;
+    var relatedTarget = e.relatedTarget;
+
+    // 如果鼠标移动到高亮相关元素上，不隐藏高亮
+    if (relatedTarget && (relatedTarget === highlightBox || relatedTarget === tagLabel || relatedTarget === overlay || relatedTarget === selectedBox || relatedTarget === selectedLabel)) {
+      return;
+    }
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: null,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 点击事件处理
+  function handleClick(e) {
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免处理 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 检查是否是交互元素，这些元素需要保留默认行为
+    var isInteractiveElement = ['input', 'textarea', 'select', 'button', 'a'].includes(target.tagName.toLowerCase());
+
+    // 如果高亮功能启用，对于非交互元素阻止默认行为和事件传播
+    if (highlightEnabled) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+    console.log("Element clicked:", {
+      tagName: target.tagName,
+      selector: selector,
+      rect: rect
+    });
+
+    // 立即更新选中高亮
+    updateSelectedHighlight(target);
+
+    // 隐藏悬停高亮，因为现在是选中状态
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-click",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 监听来自父窗口的消息
+  function handleParentMessage(event) {
+    console.log("Received message from parent:", event.data);
+    if (event.data.type === "iframe-highlight-toggle") {
+      var enabled = event.data.enabled;
+      console.log("Highlight toggle:", enabled);
+      if (enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "enable-iframe-highlight") {
+      console.log("Enable iframe highlight");
+      enableHighlight();
+    } else if (event.data.type === "disable-iframe-highlight") {
+      console.log("Disable iframe highlight");
+      disableHighlight();
+    } else if (event.data.type === "toggle-iframe-highlight") {
+      var _enabled = event.data.enabled !== undefined ? event.data.enabled : !highlightEnabled;
+      console.log("Toggle iframe highlight to:", _enabled);
+      if (_enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "update-selected-element") {
+      var selector = event.data.selector;
+      console.log("Update selected element with selector:", selector);
+      if (selector) {
+        try {
+          var element = document.querySelector(selector);
+          console.log("Found element by selector:", element);
+          updateSelectedHighlight(element);
+        } catch (error) {
+          console.warn("Failed to select element:", error);
+          updateSelectedHighlight(null);
+        }
+      } else {
+        updateSelectedHighlight(null);
+      }
+    } else if (event.data.type === "clear-selected-element") {
+      console.log("Clear selected element");
+      updateSelectedHighlight(null);
+    }
+  }
+
+  // 启用高亮功能
+  function enableHighlight() {
+    console.log("Enabling highlight");
+    document.addEventListener("mouseover", handleMouseOver, true);
+    document.addEventListener("mouseout", handleMouseOut, true);
+    document.addEventListener("click", handleClick, true);
+    highlightEnabled = true;
+    overlay.style.display = "block";
+  }
+
+  // 禁用高亮功能
+  function disableHighlight() {
+    console.log("Disabling highlight");
+    highlightEnabled = false;
+    // 保持事件监听器，但通过 highlightEnabled 变量控制行为
+    // 这样可以保留选中状态的显示
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    // 不隐藏 selectedBox 和 selectedLabel，保留选中状态
+  }
+
+  // 完全禁用高亮功能（移除所有监听器）
+  function fullyDisableHighlight() {
+    console.log("Fully disabling highlight");
+    highlightEnabled = false;
+    document.removeEventListener("mouseover", handleMouseOver, true);
+    document.removeEventListener("mouseout", handleMouseOut, true);
+    document.removeEventListener("click", handleClick, true);
+    overlay.style.display = "none";
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    selectedBox.style.display = "none";
+    selectedLabel.style.display = "none";
+  }
+
+  // 添加事件监听
+  enableHighlight();
+  window.addEventListener("message", handleParentMessage);
+
+  // 暴露全局函数供外部调用
+  window.__iframeHighlightControl = {
+    enable: enableHighlight,
+    disable: disableHighlight,
+    fullyDisable: fullyDisableHighlight,
+    isEnabled: function isEnabled() {
+      return highlightEnabled;
+    },
+    getSelectedElement: function getSelectedElement() {
+      return selectedElement;
+    },
+    updateSelected: updateSelectedHighlight,
+    // 通过消息发送开关控制
+    sendToggleMessage: function sendToggleMessage(enabled) {
+      window.parent.postMessage({
+        type: 'iframe-highlight-status',
+        enabled: enabled || highlightEnabled,
+        source: 'iframe-highlight-injector'
+      }, '*');
+    }
+  };
+
+  // 通知父窗口脚本已加载
+  try {
+    window.parent.postMessage({
+      type: "iframe-highlight-ready",
+      data: {
+        url: window.location.href,
+        userAgent: navigator.userAgent,
+        timestamp: Date.now()
+      },
+      source: "iframe-highlight-injector"
+    }, "*");
+  } catch (error) {
+    console.warn("无法发送就绪消息到父窗口:", error);
+  }
+
+  // 清理函数
+  window.__iframeHighlightCleanup = function () {
+    fullyDisableHighlight();
+    window.removeEventListener("message", handleParentMessage);
+    if (overlay.parentElement) {
+      overlay.parentElement.removeChild(overlay);
+    }
+    delete window.__iframeHighlightInitialized;
+    delete window.__iframeHighlightCleanup;
+  };
+})();
+
+</script>
+</body>
+</html>
